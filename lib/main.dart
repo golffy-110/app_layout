@@ -3,6 +3,7 @@ import 'package:app_layout/container_layout1.dart';
 import 'package:app_layout/container_layuot2.dart';
 import 'package:app_layout/container_layuot3.dart';
 import 'package:app_layout/expand.dart';
+import 'package:app_layout/stack.dart';
 import 'package:flutter/material.dart';
 
 void main() => runApp(const MaterialApp(home: myapp()));
@@ -17,7 +18,8 @@ class myapp extends StatelessWidget {
       // home: containerscreen2(),
       // home: ContainerLayuot3(),
       // home: alignscreen(),
-      home: expandscreen(),
+      // home: expandscreen(),
+      home: stackscreen(),
       
     );
   }
